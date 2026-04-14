@@ -1,0 +1,78 @@
+﻿Pays,Processus_de_restitution,Etape,Principe,Paramètre,Définition_opérationnelle,Degré_évalué,Preuves_acceptées,Description_du_paramètre_retenu,Type_de_preuves_:_A=publiques_;_B=sur_demande_rest,Qualité_de_preuves_:_A=source_primaire_officielle_,Applicabilité_Oui_Non,Deal-Breaker_Oui_Non,Information_manquante,Commentaires___justification_du_degré,Degré_3,Degré_2,Degré_1,Degré_0
+,,E1,transparence (P_T) ,1. Modalités d'accès à l'information ,Le paramètre évalue le degré d’accessibilité publique et effective des informations clés relatives au processus de restitution.,,,,,,,,,,"Les informations clés relatives au processus de restitution sont cumulativement :
+a) publiées en source ouverte (librement accessibles, sans restriction),
+b) centralisées sur une page ou plateforme dédiée,
+c) accessibles par défaut depuis le pays d’origine et le pays d’accueil,
+d) disponibles au minimum dans les langues pertinentes des deux pays.","Les informations clés relatives au processus de restitution sont publiées, mais une ou plusieurs des conditions suivantes est remplie: 
+a) l’accès n’est pas pleinement ouvert (accès sur demande, inscription préalable, diffusion restreinte ou partiellement discrétionnaire),
+b) les informations ne sont pas centralisées sur une plateforme dédiée et sont dispersées sur plusieurs supports sans point d’entrée clair,
+c) les informations ne sont accessibles que depuis un seul des pays concernés (pays d’origine ou pays d’accueil),
+d) les informations ne sont disponibles que dans une seule langue ou dans une langue non pertinente pour certaines parties prenantes.","Les informations ne sont pas publiées en source ouverte, ou leur diffusion est exceptionnelle, discrétionnaire, ou limitée à des annonces générales.",Aucune information n'est publiée. 
+,,Etape de la négociation entre Etats des modalités de restitution.,"Les acteurs non- gouvernementaux et le public en général sont informés des principales étapes du calendrier des négociations, des informations essentielles sur la nature des avoirs confisqués donnant lieu à restitution et ont accès, le cas échéant, aux accords ad hoc de restitution conclus à l’issue des négociations.",2. Niveau de détail de l'information ,"Le paramètre évalue dans quelle mesure les informations publiées sur l’affaire et sur le processus de restitution couvrent l’ensemble des éléments nécessaires à la compréhension des décisions, des flux financiers et des modalités de restitution, avec un niveau de précision suffisant pour permettre une analyse et un suivi indépendants.",,,,,,,Certains contrats entre des parties prenantes ne sont pas publiés (faire descendre d'un niveau),,,"Les informations publiées couvrent l’ensemble des éléments suivants :
+a) Informations substantielles sur l’affaire (nature de l’affaire/décision(s) de confiscation/identité des personnes morales et physiques impliquées/chefs d’accusation/
+type et montants des avoirs concernés.)
+
+b) Cadre général de restitution et partage des fonds (cadre juridique applicable/règles et accords de partage/montants détaillés des dépenses raisonnables déduites par l’État d’accueil.)
+
+c) Modalités concrètes de restitution
+montants précis des avoirs confisqués et restitués (calendrier du processus de restitution, choix et justification de l’affectation finale des fonds/modalités de suivi de l’utilisation des fonds.)","Les informations publiées couvrent une partie substantielle des éléments ci-dessouss, mais certains éléments clés sont absents ou insuffisamment détaillés (ex. montants agrégés, absence de justification, calendrier incomplet).
+
+a) Informations substantielles sur l’affaire (nature de l’affaire/décision(s) de confiscation/identité des personnes morales et physiques impliquées/chefs d’accusation/
+type et montants des avoirs concernés.)
+
+b) Cadre général de restitution et partage des fonds (cadre juridique applicable/règles et accords de partage/montants détaillés des dépenses raisonnables déduites par l’État d’accueil.)
+
+c) Modalités concrètes de restitution
+montants précis des avoirs confisqués et restitués (calendrier du processus de restitution, choix et justification de l’affectation finale des fonds/modalités de suivi de l’utilisation des fonds.)","Seules des informations générales ou de contexte sont publiées, telles que : les États parties, montants globaux restitués, rappels généraux des chefs de condamnation,
+sans information détaillée sur les décisions, les flux ou les modalités de restitution.",Aucune information n'est publiée. 
+,,,,"3. Temporalité, fréquence et actualisation des informations publiées","Le paramètre évalue le degré d’exhaustivité et de précision des informations publiées sur l’affaire et sur le processus de restitution, permettant une compréhension complète des décisions, des flux financiers et des modalités de restitution.",,,,,,,,,,"La publication est opportune et continue. Les informations clés sont publiées :
+a) sans délai excessif après la définition du cadre de restitution et la prise des décisions pertinentes, 
+b) avant le transfert effectif des fonds,
+c) sont actualisées régulièrement en cas d’évolution du processus.","La publication est tardive ou irrégulière. Les informations sont publiées avant la clôture complète du processus de restitution, mais une des deux conditions suivantes est remplie :
+a) la publication s'effectue avec un décalage significatif par rapport aux décisions prises.
+b) la publication s'effectue de manière irrégulière, sans mise à jour systématique.","La publication est tardive ou a posteriori. La publication s'effectue selon une ou plusieurs des modalités suivantes: 
+a) uniquement peu avant le transfert final des fonds,
+b) à la fin du processus de restitution,
+c) ne font l’objet d’aucune actualisation en cours de processus.",Aucune information n'est publiée. 
+,,,redevabilité (P_R),4. planification et formalisation du processus de restitution,"Le paramètre évalue si le processus de restitution repose sur une planification explicite, définissant des objectifs intermédiaires et finaux clairs, ainsi que des modalités de suivi et d’évaluation permettant d’apprécier la mise en œuvre et les résultats du processus.",,,,,,,,,,"Les éléments suivants sont clairement et cumulativement définis à l'issue du processus de négociations: 
+a) les objectifs finaux et intermédiaires 
+b) les modalités de suivi et d’évaluation ","Les objectifs finaux et intermédiaires du processus de restitution, ainsi que les modalités de suivi et d'évaluation, sont définie de manière vague et non exhaustive. ","Les objectifs finaux et intermédiaires se sont pas définis à l'issue du processus de négociation, dans le MOU ou équivalent. ",Aucune information n'est publiée. 
+,,,,5. tracabilité financière de la restitution,,,,,,,,,,,Une ligne séparée est présente dans les comptes des deux Etats ,"Une ligne séparée est présente dans les comptes d'un des deux Etats, d'orignie ou d'accueil.",Aucune garantie n'existe sur la création de lignes de compte séparées. ,Aucune information n'est publiée. 
+,,,"A l’issue des négociations, les modalités de restitution, les rôles et les responsabilités des autorités du pays d’accueil et du pays d’origine, les objectifs du processus de restitution ainsi que les modalités de suivi et d’évaluation sont clairement définis.",5. répartition des rôles ,"Le paramètre examine si les acteurs impliqués dans le processus de restitution sont clairement identifiés, avec une répartition précise des rôles et responsabilités, afin de déterminer qui est redevable à chaque étape et vers qui les citoyens et la société civile peuvent se tourner pour obtenir des informations ou formuler des demandes.",,,,,,,,,,"Les éléments suivants sont clairement et cumulativement définis : 
+a) Les rôles des autorités gouvernementales impliquées.
+b) L'étape à partir de laquelle ces autorités gouvernementales interviennent.
+c) Les points de contact au sein des différentes autorités intervenantes.
+","Lors de la négociation de la restitution et (le cas échéant) dans les accords publiés répondent à une ou plusieurs des éléments suivants : 
+a) seules les autorités principales du pays d’origine et du pays d’accueil intervenant dans la restitution sont identifiées.
+b) l'étape à laquelle ces autorités gouvernementales interviennent n'est définie.
+b) aucun point de contact n’est désigné au sein des différentes autorités intervenantes.",Les rôles et responsabilités ne sont pas définis dans les publications relatives aux négociations des modalités de restitution.,Aucune information n'est publiée. 
+,,,,6. responsabilité et recours ,"Le paramètre apprécie l’existence et l’effectivité de mécanismes permettant de signaler, prévenir et sanctionner les défaillances éventuelles du processus de restitution, ainsi que la mise en place de recours et de mesures correctives dissuasives et adaptées aux enjeux spécifiques de la restitution des biens mal acquis.",,,,,,,Une clause exclue expréssément  la responsabilité d'un ou des Etats. ,,,"Les accords prévoient (cumulativement) que:
+a) Les Etats d'accueil et d'origine, le cas échant, répondent aux irrégularités identifiées au cours du processus de restitution.
+b) des clauses prévoyant la suspension du transfert des avoirs s'il y a des soupçons d'irrégularité 
+c) des clauses prévoyant la suspensoin du transfert des avoirs s'il y a des soupçons de non respect des principes GAFAR (ou équivalents) .","Lors de la négociation de la restitution et (le cas échéant) dans les accords publiés, le pays d’origine et le pays d’accueil n’adoptent aucune disposition concernant: 
+a) leur responsabilité réciproque.
+b) la suspension du processus de restitution en cas d’irrégularité ou de non-respect des principes du GFAR (ou équivalent)","Dans le cas où la restitution est en cours : aucun mécanisme de redevabilité spécifique n'est mis en place (ou ne semble être discuté). 
+
+Dans le cas ou les accords ad hoc de restitutions sont finalisés, une (ou plusieurs) des conditions suivantes est remplie: 
+a) aucun mécanisme de redevabilité spécifique n'est mis en place 
+b) une clause est instituée excluant expressément la responsabilité de l'Etat d'origine et d'accueil",Aucune information n'est publiée. 
+,,,inclusivité (P_I),7. capacité d'action,Le paramètre évalue si les organisations de la société civile a accès en temps utile aux informations pertinente sur  les négociations. ,,,,,,,,,,"La publication de la documentation relative à la restitution (MOU ou équivalents) respecte cumulativement des conditions suivant : 
+a) La société civile a accès à celle-ci dans son ensemble.
+b) Elle est accessible (et donc publiée) au lendemain des négociations.",La publication de la documentation relative à la restitution (MOU ou équivalents) est tardive (ne se fait pas en temps raisonnable après sa prise en effets). ,La publication de la documentation relative à la restitution (MOU ou équivalents) n'est pas publiée. ,
+,,,,8. Usabilité et qualité des documents accessibles,,,,,,,,,,,"La forme de publication du document MOU ou éuqivalent est claire, accessible facilement, facilement naviguable et compréhensible. Ex:  (police claire, plan tactile et naviguable, résumé) ","La forme de publication du document MOU ou équivalent est un pdf, ou un document scanné difficilement naviguable. ","La forme de publication de la documentation relative aux accords de restitution se fait à travers des annonces de presse, irrégulières et/ou non centralisées.",Il n'y a aucune publication concernant les accords de resrtitution. 
+,,,La société civile et le grand public ont accès sans délai aux informations. Leurs préoccupations et suggestions sont prises en compte. La société civile est également associée aux négociations en vue de la conclusion des accords ad hoc de restitution.,9. modalités de participation ,"Le paramètre mesure le degré d’intégration de la société civile dans le processus de restitution, en appréciant la nature de sa participation (consultation ou implication active), les mécanismes mis en place pour recueillir et prendre en compte ses contributions, ainsi que le moment à partir duquel elle est associée aux différentes étapes du processus. ",,,,,,,,,,"Un dialogue à ""quatre voix"" est mis en place, c’est-à-dire que son intégrés durant la négociation de la restitution: 
+a) le pays d’accueil des avoirs 
+b) le pays d’origine des avoirs 
+c) les OSC du pays d’accueil
+d) les OSC du pays d’origine. ","En vue des négociations des modalités de restitution entre le pays d'accueil et le pays d'origine :
+a) Les autorités compétentes du pays d’origine et du pays d’accueil n'auditionnent que les OSC de leur choix.
+b) Cette audition ne couvre que des points limités (leur intégration dans les négociations ne s'effectue qu'à titre consultatif). ","La négiciation s'effectue selon une des modalités suivantes:  
+a) Les OSC ne sont ni consultées, ni intégrées au processus de négociation
+b) Aucun document accessible ne permet de confirmer/vérifier que les OSC sont auditionnées dans l'objectif d'être inclues aux négociations des accords de restitutions. ",Aucune information n'est publiée. 
+,,,,10. critères de sélection ,"Le paramètre examine si la sélection des représentants de la société civile participant au processus de restitution repose sur des critères et des procédures clairs, objectifs et transparents, garantissant leur légitimité, leur représentativité et leur capacité à contribuer de manière crédible et indépendante au processus.",,,,,,,,,,"La sélection des OSC associés aux négociations s'effectue (cumulativement): 
+a) par les autorités du pays d'accueil et d'origine 
+b) de manière transparente 
+c) en associant une ou plusieurs OSC aux négociations 
+d) en accord avec les meilleures pratiques de sélection d'acteurs issus de la société civile ","Les OSC auditionnées lors des négociations sont: 
+a) sélectionnées à la totale discrétion des pays d'accueil et d'origine (sélection des OSC de leur choix). 
+b) sélectionnées sans aucune transparence quant aux critères pris en compte.","Les OSC ne sont ni consultées, ni intégrées au processus de négociation. Ce degré est également retenu dans le cas ou aucun  document accessible ne permet de confirmer ou de vérifier l'audition des OSC dans l'objectif de les inclure aux négociations des accords de restitution. ",Aucune information n'est publiée. 

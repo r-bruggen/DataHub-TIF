@@ -1,0 +1,25 @@
+RECAPITULATIF DES DONNEES
+==================================================
+Date de traitement: 2026-04-14 11:31:00
+Fichier source: Codification _ Evalution des restitutions des biens mal acquis copy.xlsx
+
+
+--- Etape 1 ---
+Lignes: 11
+Colonnes: Pays, Processus_de_restitution, Etape, Principe, Paramètre, Définition_opérationnelle, Degré_évalué, Preuves_acceptées, Description_du_paramètre_retenu, Type_de_preuves_:_A=publiques_;_B=sur_demande_rest
+... et 9 autres colonnes
+
+--- Etape 2 ---
+Lignes: 9
+Colonnes: Pays, Processus_de_restitution, Etape, Principe, Paramètre, Définition_opérationnelle, Degré_sélectionné, Preuves_acceptées, Description_du_degré_retenu, Type_de_preuves_:_A=publiques_;_B=sur_demande_rest
+... et 9 autres colonnes
+
+--- Etape 3 ---
+Lignes: 9
+Colonnes: Pays, Processus_de_restitution, Etape, Principe, Paramètre, Le_paramètre_évalue_le_degré_d’accessibilité_publi, Degré_évalué, Preuves_acceptées, Description_du_paramètre_retenu, Type_de_preuves_:_A=publiques_;_B=sur_demande_rest
+... et 9 autres colonnes
+
+--- Etape 4 ---
+Lignes: 11
+Colonnes: Pays, Processus_de_restitution, Etape, Principe, Paramètre, Le_paramètre_évalue_le_degré_d’accessibilité_publi, Source, Preuves_acceptées, Description_du_paramètre_retenu, Type_de_preuves_:_A=publiques_;_B=sur_demande_rest
+... et 9 autres colonnes
